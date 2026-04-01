@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 320px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 14px;
+      color: #333;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+    #domain {
+      font-weight: bold;
+      color: #1a73e8;
+      margin-bottom: 12px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 8px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      color: #fff;
+    }
+    #open-all {
+      background: #1a73e8;
+    }
+    #open-all:hover {
+      background: #1557b0;
+    }
+    #open-site {
+      background: #34a853;
+    }
+    #open-site:hover {
+      background: #2d9249;
+    }
+    #open-standalone {
+      background: #666;
+    }
+    #open-standalone:hover {
+      background: #555;
+    }
+    .section-label {
+      font-size: 11px;
+      color: #888;
+      margin: 12px 0 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+  <h2>SEO Site Opener</h2>
+  <div id="domain">Loading...</div>
+  <button id="open-all">Open All URLs</button>
+  <div class="section-label">Site-specific tools</div>
+  <button id="open-site">Open Site URLs Only</button>
+  <div class="section-label">Standalone tools</div>
+  <button id="open-standalone">Open Standalone URLs Only</button>
+  <script src="popup.js"></script>
+</body>
+</html>
